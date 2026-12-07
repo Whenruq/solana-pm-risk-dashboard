@@ -1,0 +1,87 @@
+index 0: decode fail list index out of range
+index 1: decode fail list index out of range
+index 2: name='' market_index=66 match=False end=1240/1216 status={'Initialized': {}}
+index 3: name='�@���������\x0e' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 4: decode fail list index out of range
+index 5: name='' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 6: name='��������' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 7: name='��������' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 8: name='�����������\x02' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 9: decode fail list index out of range
+index 10: name='' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 11: name='' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 12: name='' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 13: name='' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 14: name='U����������\x0e' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 15: name='' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 16: decode fail list index out of range
+index 17: name='�������' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 18: name='A�������' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 19: name='' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 20: name='' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 21: name='' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 22: name='' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 23: decode fail list index out of range
+index 24: decode fail list index out of range
+index 25: name='' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 26: name='' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 27: name='' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 28: decode fail list index out of range
+index 29: name='�p���������\x0e' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 30: decode fail list index out of range
+index 31: name='' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 32: name='' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 33: decode fail list index out of range
+index 34: name='' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 35: name='' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 36: name='ET' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 37: name='OTE-2024-BET' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 38: name='2024-BET' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 39: name='AR-AND-WIN-BET' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 40: name='RIC-BET' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 41: name='CHIGAN-BET' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 42: name='' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 43: name='-BET' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 44: name=';����������\x0e' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 45: name='' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 46: name='N-BET' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 47: name='' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 48: name='' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 49: name='-DRVRS-CHMP' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 50: name='S-GP' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 51: decode fail list index out of range
+index 52: decode fail list index out of range
+index 53: name='' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 54: name='�\n���������\x08' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 55: name='�%���������\x08' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 56: decode fail list index out of range
+index 57: name='ONS-BET' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 58: name='IEFS-BET' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 59: decode fail list index out of range
+index 60: name='��������' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 61: decode fail list index out of range
+index 62: name='' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 63: decode fail list index out of range
+index 64: name='' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 65: name='��������' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 66: name='' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 67: decode fail list index out of range
+index 68: decode fail list index out of range
+index 69: name='' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 70: name='z�������' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 71: decode fail list index out of range
+index 72: name='' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 73: decode fail list index out of range
+index 74: name='' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 75: name='' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 76: decode fail list index out of range
+index 77: name='' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 78: decode fail list index out of range
+index 79: decode fail list index out of range
+index 80: name='' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 81: decode fail list index out of range
+index 82: decode fail list index out of range
+index 83: name='\x136������' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 84: name='6i������' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+index 85: name='' market_index=0 match=False end=1240/1216 status={'Initialized': {}}
+found=86 fails=25 BET=9 slot=478111923

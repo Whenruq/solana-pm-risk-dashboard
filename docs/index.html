@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solana Prediction Market Risk Dashboard</title>
+<style>
+body{font-family:system-ui,sans-serif;background:#0b0e14;color:#e6e9f0;margin:0;padding:16px}
+h1{font-size:20px;margin:0 0 4px} .sub{color:#9aa4b8;font-size:13px;margin-bottom:14px}
+.cards{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.card{background:#151a26;border:1px solid #26304a;border-radius:10px;padding:10px 14px;min-width:130px}
+.card b{display:block;font-size:18px} .card span{color:#9aa4b8;font-size:12px}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{padding:7px 8px;border-bottom:1px solid #232b40;text-align:right}
+th{color:#9aa4b8;font-weight:600} td.name{text-align:left;font-weight:600}
+td.score{font-weight:700;color:#7ee2a8} td.flags{text-align:left;color:#ffb86b;font-size:12px}
+.wrap{overflow-x:auto} .method{color:#9aa4b8;font-size:12px;margin-top:14px;line-height:1.6}
+.banner{background:#2a1f14;border:1px solid #6b4a1f;border-radius:10px;padding:10px 14px;font-size:13px;margin-bottom:14px}
+</style></head><body>
+<h1>Solana Prediction Market Risk Dashboard</h1>
+<div class="sub">Drift BET markets on Solana mainnet · snapshot 2026-12-06T08:27:13.629213+00:00 · slot 478111923 · read-only public on-chain data, no wallet, no trading</div>
+<div class="banner"><b>Snapshot finding:</b> all 13 Drift BET prediction markets are currently settled or delisted (last trades in 2024–2025, expiry prices resolved to ~0% or ~100%). No BET market is active right now. The table below ranks every BET market by health score computed from its final on-chain state, so the wind-down is visible in the numbers instead of hidden.</div>
+<div class="cards">
+<div class="card"><b>13</b><span>BET markets tracked</span></div>
+<div class="card"><b>0</b><span>active right now</span></div>
+<div class="card"><b>$111010.00M</b><span>total vAMM liquidity</span></div>
+<div class="card"><b>$1.55M</b><span>total volume 24h (final)</span></div>
+<div class="card"><b>$233</b><span>total open interest</span></div>
+</div>
+<div class="wrap"><table>
+<tr><th>#</th><th style="text-align:left">Market</th><th>Status</th><th>Implied prob.</th><th>Liquidity</th><th>Volume 24h</th><th>Open interest</th><th>Expiry</th><th>Health</th><th style="text-align:left">Risk flags</th></tr>
+<tr>
+<td>1</td><td class="name">WARWICK-FIGHT-WIN-BET</td>
+<td>Settled</td>
+<td>0.0%</td>
+<td>$100000.00M</td>
+<td>$3.0K</td>
+<td>$0</td>
+<td>2024-10-14</td>
+<td class="score">56</td>
+<td class="flags">not active, tail price, expired</td></tr>
+<tr>
+<td>2</td><td class="name">TRUMP-WIN-2024-BET</td>
+<td>Settled</td>
+<td>98.0%</td>
+<td>$1000.00M</td>
+<td>$1.38M</td>
+<td>$0</td>
+<td>2024-11-06</td>
+<td class="score">50</td>
+<td class="flags">not active, expired</td></tr>
+<tr>
+<td>3</td><td class="name">LANDO-F1-SGP-WIN-BET</td>
+<td>Settled</td>
+<td>97.4%</td>
+<td>$1000.00M</td>
+<td>$99.9K</td>
+<td>$0</td>
+<td>2024-09-23</td>
+<td class="score">44</td>
+<td class="flags">not active, expired</td></tr>
+<tr>
+<td>4</td><td class="name">FED-CUT-50-SEPT-2024-BET</td>
+<td>Settled</td>
+<td>99.0%</td>
+<td>$1000.00M</td>
+<td>$61.9K</td>
+<td>$0</td>
+<td>2024-09-19</td>
+<td class="score">43</td>
+<td class="flags">not active, tail price, expired</td></tr>
+<tr>
+<td>5</td><td class="name">NBAFINALS25-OKC-BET</td>
+<td>Delisted</td>
+<td>96.8%</td>
+<td>$1000.00M</td>
+<td>$1.4K</td>
+<td>$2</td>
+<td>2025-06-26</td>
+<td class="score">38</td>
+<td class="flags">not active, expired</td></tr>
+<tr>
+<td>6</td><td class="name">DEMOCRATS-WIN-MICHIGAN-BET</td>
+<td>Settled</td>
+<td>0.0%</td>
+<td>$1000.00M</td>
+<td>$2.2K</td>
+<td>$0</td>
+<td>2024-11-07</td>
+<td class="score">35</td>
+<td class="flags">not active, tail price, expired</td></tr>
+<tr>
+<td>7</td><td class="name">SUPERBOWL-LIX-CHIEFS-BET</td>
+<td>Settled</td>
+<td>0.0%</td>
+<td>$1000.00M</td>
+<td>$1.6K</td>
+<td>$0</td>
+<td>2025-02-10</td>
+<td class="score">35</td>
+<td class="flags">not active, tail price, expired</td></tr>
+<tr>
+<td>8</td><td class="name">REPUBLICAN-POPULAR-AND-WIN-BET</td>
+<td>Settled</td>
+<td>99.8%</td>
+<td>$1000.00M</td>
+<td>$793</td>
+<td>$0</td>
+<td>2024-11-13</td>
+<td class="score">33</td>
+<td class="flags">not active, tail price, expired</td></tr>
+<tr>
+<td>9</td><td class="name">SUPERBOWL-LIX-LIONS-BET</td>
+<td>Settled</td>
+<td>0.0%</td>
+<td>$1000.00M</td>
+<td>$419</td>
+<td>$0</td>
+<td>2025-01-20</td>
+<td class="score">31</td>
+<td class="flags">not active, tail price, expired</td></tr>
+<tr>
+<td>10</td><td class="name">KAMALA-POPULAR-VOTE-2024-BET</td>
+<td>Settled</td>
+<td>0.0%</td>
+<td>$1000.00M</td>
+<td>$203</td>
+<td>$0</td>
+<td>2024-11-13</td>
+<td class="score">30</td>
+<td class="flags">not active, tail price, expired</td></tr>
+<tr>
+<td>11</td><td class="name">BREAKPOINT-IGGYERIC-BET</td>
+<td>Settled</td>
+<td>0.0%</td>
+<td>$1000.00M</td>
+<td>$4</td>
+<td>$0</td>
+<td>2024-09-23</td>
+<td class="score">21</td>
+<td class="flags">not active, tail price, expired</td></tr>
+<tr>
+<td>12</td><td class="name">WLF-5B-1W-BET</td>
+<td>Delisted</td>
+<td>71.4%</td>
+<td>$10.00M</td>
+<td>$2</td>
+<td>$231</td>
+<td>2025-09-04</td>
+<td class="score">20</td>
+<td class="flags">not active, expired</td></tr>
+<tr>
+<td>13</td><td class="name">NBAFINALS25-BOS-BET</td>
+<td>Delisted</td>
+<td>0.0%</td>
+<td>$1000.00M</td>
+<td>$2</td>
+<td>$0</td>
+<td>2025-05-25</td>
+<td class="score">20</td>
+<td class="flags">not active, tail price, expired</td></tr>
+</table></div>
+<div class="method"><b>How to read this.</b> Implied probability is the market mark price (0–100%). Liquidity is the vAMM quote reserve in USDC. Health score (0–100) ranks markets by log-normalized liquidity (40%), 24h volume (30%), open-interest notional (20%) and time to expiry (10%) — every input is shown in the table so the ranking can be checked. Flags call out non-active status, tail prices (&lt;2% or &gt;98%), expired markets, expiry under 3 days, liquidity under $10K, and zero 24h volume. Data: Drift program PerpMarket accounts read directly from Solana mainnet via public RPC at snapshot time (slot 478111923); decoding validated against on-chain invariants (market index, sqrt_k = sqrt(base × quote) reserves). Status labels map the on-chain status byte (1 = Active, 7 = Delisted, 8 = Settled). Volume and open interest for settled markets are the final frozen values from their last trading period.</div>
+</body></html>
